@@ -1,0 +1,102 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+/* 変化する顔アイコンのスタイル */
+#face-icon-display {
+    margin: 20px 0;
+}
+
+#current-face {
+    font-size: 80px; /* アイコンを大きく表示 */
+    transition: transform 0.2s ease-out; /* 変化を滑らかに */
+    display: inline-block;
+}
+
+/* スライダーバーのスタイル */
+#mood-slider {
+    width: 100%;
+    margin: 20px 0;
+    -webkit-appearance: none; /* デフォルトのスタイルをリセット */
+    height: 10px;
+    /* グラデーションを付けて気持ちの変化を視覚化 */
+    background: linear-gradient(to right, #e74c3c, #f39c12, #f1c40f, #2ecc71, #3498db);
+    border-radius: 5px;
+    outline: none;
+    opacity: 0.8;
+    transition: opacity .2s;
+}
+
+#mood-slider:hover {
+    opacity: 1;
+}
+
+/* スライダーのつまみのスタイル */
+#mood-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #34495e;
+    cursor: pointer;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    font-size: 0.8em;
+    color: #666;
+}
+
+/* その他フォーム部品のスタイル */
+form label {
+    display: block;
+    text-align: left;
+    margin: 15px 0 5px;
+    color: #333;
+}
+
+textarea {
+    width: 97%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+}
+
+button {
+    background-color: #95a5a6; /* ボタンは無効な状態としてグレーアウト */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: not-allowed;
+    margin-top: 20px;
+    font-size: 1em;
+}

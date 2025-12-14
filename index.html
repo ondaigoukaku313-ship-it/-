@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今日の気持ちチェック</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>😊 今日の気持ち入力 😟</h1>
+
+        <div class="rating-area">
+            <div id="face-icon-display">
+                <span class="emoji" id="current-face">🙂</span>
+            </div>
+
+            <p>バーを動かして、今の気持ちに一番近い顔を選んでね。</p>
+
+            <input type="range" id="mood-slider" min="1" max="5" value="3">
+
+            <div class="labels">
+                <span>1 (元気ない)</span>
+                <span>2 (ちょっと...)</span>
+                <span>3 (ふつう)</span>
+                <span>4 (良い気分)</span>
+                <span>5 (最高！)</span>
+            </div>
+        </div>
+
+        <form id="mood-form">
+            <label for="student-name">名前（学年・組もあれば入力）:</label>
+            <input type="text" id="student-name" required placeholder="例: 1年A組 山田太郎">
+            <label for="comment">先生に伝えたいこと（任意）:</label>
+            <textarea id="comment" rows="3" placeholder="何かあれば書いてね"></textarea>
+
+            <button type="submit" id="submit-btn" disabled>送信（まだ機能は有効ではありません）</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
